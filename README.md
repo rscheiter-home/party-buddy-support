@@ -18,4 +18,8 @@ Open the iOS Settings app, find Party Buddy under Apps, and allow Contacts. You 
 **The pickup text has no map link.**
 Allow Location for Party Buddy in the iOS Settings app. Without it, the text asks your driver to call you.
 
+## Party Buddy in 2009
+
+Party Buddy first came out in May 2009. The [original website](https://web.archive.org/web/20110204161757/http://party-buddy.com/) is still in the Wayback Machine, as it looked in February 2011. It describes version 1.0, so some details differ from the app today.
+
 [Privacy policy](PRIVACY.md)
